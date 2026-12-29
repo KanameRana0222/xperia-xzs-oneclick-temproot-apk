@@ -7,6 +7,9 @@ aarch64).
 The app is written in **Kotlin** and packages the CVE-2019-2215 exploit plus a
 small root shell daemon as static aarch64 assets. No Java source is used.
 
+The underlying C exploit/adaptation project is
+[xperia-xzs-cve-2019-2215-temproot](https://github.com/KanameRana0222/xperia-xzs-cve-2019-2215-temproot).
+
 ## Verified target
 
 - Xperia XZs SO-03J, Android 7.1.1, build `41.2.B.0.227`
